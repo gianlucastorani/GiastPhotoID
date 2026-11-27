@@ -1,0 +1,70 @@
+================================================================================
+GIAST PHOTO ID — Utility per la Rinomina Cronologica Multi-Fotocamera
+Per Fotografi Professionisti e Fotoamatori Evoluti
+================================================================================
+
+Giast Photo ID è un programma gratuito e portable per Windows pensato per
+fotografi professionisti e fotoamatori evoluti, nato per mettere ordine negli
+archivi fotografici quando si scatta con più fotocamere e smartphone
+contemporaneamente (es. più corpi macchina durante eventi, reportage o viaggi).
+
+Legge la data e l'ora reali di scatto dai metadati EXIF (tramite ExifTool),
+riordina tutte le foto in un'unica cronologia comune e assegna un ID progressivo
+giornaliero pulito, mantenendo accoppiati i file RAW + JPEG e i file XMP.
+
+--------------------------------------------------------------------------------
+1. INSTALLAZIONE E PRIMO AVVIO (AVVISO WINDOWS SMARTSCREEN)
+--------------------------------------------------------------------------------
+Il programma è 100% portable (non richiede installazione):
+1. Estrai l'intero contenuto dello ZIP in una cartella a tua scelta.
+2. NON spostare GiastPhotoID.exe fuori dalla sua cartella (deve restare accanto
+   a _internal, exiftool.exe ed exiftool_files).
+3. Avvia GiastPhotoID.exe.
+
+NOTA SU WINDOWS DEFENDER SMARTSCREEN:
+Essendo un software gratuito amatoriale privo di certificato commerciale a
+pagamento, al primo avvio Windows potrebbe mostrare l'avviso "PC protetto da
+Windows". Clicca su "Ulteriori informazioni" e poi su "Esegui comunque".
+
+--------------------------------------------------------------------------------
+2. PROFILI DI ESEMPIO INCLUSI (SALVA / CARICA IMPOSTAZIONI)
+--------------------------------------------------------------------------------
+Il programma permette di salvare e caricare le impostazioni in formato JSON.
+Nella cartella trovi due profili pronti per orientarti subito:
+
+- Esempio-Impostazioni-GiastPhotoID.json (Il mio profilo reale di partenza):
+  Mostra una configurazione reale per un corredo misto Nikon (D3200, D3300,
+  D7500, Z 5) e vari smartphone (Pixel 7a, Moto G86, Samsung, Honor). Ideale
+  per capire come abbreviare i nomi EXIF dei dispositivi in alias corti.
+
+- Profilo-Esempio-Generico.json (Base generica multi-brand):
+  Un modello neutro con codice autore "FOTO", schema "{AUTHOR}-{DATE}-{SEQ}"
+  e alcuni alias d'esempio (Canon, Nikon, Sony, iPhone). Puoi caricarlo nel
+  programma, personalizzarlo con le tue iniziali e le tue fotocamere e salvarlo!
+
+--------------------------------------------------------------------------------
+3. GUIDA RAPIDA E SICUREZZA
+--------------------------------------------------------------------------------
+1. Verifica che in alto compaia "Sistema: OK" (altrimenti apri "Diagnostica").
+2. Configura i parametri o carica uno dei profili .json di esempio.
+3. Seleziona la cartella delle foto e clicca su "Analizza".
+4. Controlla l'anteprima dei nuovi nomi (ed eventualmente imposta alias o
+   offset d'orologio per le fotocamere non sincronizzate).
+5. Avvia la rinomina. Ogni operazione crea un file CSV che ti permette di
+   effettuare il ROLLBACK (ripristino dei nomi originali) in qualsiasi momento.
+
+CONSIGLIO: Effettua sempre una copia di backup delle tue foto prima di eseguire
+operazioni di rinomina massiva.
+
+--------------------------------------------------------------------------------
+4. RIFERIMENTI UFFICIALI, DONAZIONI E CREDITI
+--------------------------------------------------------------------------------
+Questo software è rilasciato gratuitamente per soddisfazione personale e per
+aiutare chi ha lo stesso problema. Se ti è stato utile e vuoi offrirmi un caffè:
+
+- Donazione libera (PayPal): https://paypal.me/gianlucastorani/
+- Autore e Sito Web:         Gianluca Storani (Giast) - https://www.giast.com
+- Repository GitHub:         https://github.com/gianlucastorani/GiastPhotoID
+
+Licenza: MIT License (vedi LICENSE.txt) - Fornito "COSÌ COM'È" senza garanzie.
+Include ExifTool by Phil Harvey (https://exiftool.org/).
