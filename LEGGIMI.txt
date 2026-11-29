@@ -23,10 +23,14 @@ Il programma è 100% portable (non richiede installazione):
    a _internal, exiftool.exe ed exiftool_files).
 3. Avvia GiastPhotoID.exe.
 
-NOTA SU WINDOWS DEFENDER SMARTSCREEN:
+NOTA SU WINDOWS DEFENDER SMARTSCREEN E INTEGRITÀ (SHA-256):
 Essendo un software gratuito indipendente privo di certificato commerciale a
 pagamento, al primo avvio Windows potrebbe mostrare l'avviso "PC protetto da
 Windows". Clicca su "Ulteriori informazioni" e poi su "Esegui comunque".
+Al primo avvio lo Splash Screen estrarrà automaticamente ExifTool in 1 secondo.
+Per verificare l'integrità del pacchetto scaricato, nella sezione Releases di
+GitHub trovi sempre il codice sorgente pubblico (giast_photo_id.py) e l'impronta
+crittografica ufficiale SHA-256 (.sha256).
 
 2. PROFILO DI ESEMPIO INCLUSO (SALVA / CARICA IMPOSTAZIONI)
 --------------------------------------------------------------------------------
@@ -66,6 +70,11 @@ It reads the capture date/time from EXIF metadata (via ExifTool), sorts all
 files down to the second, and assigns a clean daily sequential ID while keeping
 RAW + JPEG pairs and XMP sidecar files synchronized with the exact same ID.
 
+- BILINGUAL UI (IT / EN): Click "IT" or "EN" in the top-right corner of the app
+  to switch the entire user interface between Italian and English at any time.
+- DARK & LIGHT THEMES (🌙 / ☀️): Dark Pro Studio theme enabled by default, with
+  a one-click Sun/Moon switch in the top-right corner for Light mode.
+
 1. INSTALLATION & FIRST LAUNCH (WINDOWS SMARTSCREEN)
 --------------------------------------------------------------------------------
 1. Extract the entire ZIP archive into any folder on your PC.
@@ -94,8 +103,10 @@ RIFERIMENTI UFFICIALI, DONAZIONI E CREDITI / LINKS, DONATIONS & CREDITS
 Questo software è rilasciato gratuitamente. Se ti è stato utile e vuoi offrirmi
 un caffè / Released for free. If you find it useful and want to buy me a coffee:
 
-- Donazione libera (PayPal): https://paypal.me/gianlucastorani/
+- Donazione libera (PayPal): https://www.paypal.biz/gianlucastorani
 - Autore e Sito Web:         Gianluca Storani (Giast) - https://www.giast.com
+- Guida Ufficiale (ITA):     https://www.giast.com/photography/giast-photo-id/
+- Official Guide (ENG):      https://www.giast.com/photography/giast-photo-id-en
 - Repository GitHub:         https://github.com/gianlucastorani/GiastPhotoID
 
 Licenza / License: MIT License (see LICENSE.txt) - Provided "AS IS".
