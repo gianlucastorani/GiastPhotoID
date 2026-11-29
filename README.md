@@ -2,11 +2,48 @@
   <img src="splash_logo.png" alt="Giast Photo ID Logo" width="680">
 </p>
 
-# Giast Photo ID — Utility per la Rinomina Cronologica Multi-Fotocamera | Multi-Camera Chronological EXIF Renamer
+# Giast Photo ID - Multi-Camera Chronological EXIF Renamer | Utility per la Rinomina Cronologica Multi-Fotocamera
 
-> **[ITA]** Utility gratuita e portable per Windows pensata per **fotografi professionisti e fotoamatori evoluti** per ordinare e rinominare cronologicamente scatti provenienti da più fotocamere e smartphone.
->
 > **[ENG]** Free portable Windows utility designed for **professional and advanced photographers** to chronologically sort and rename photos taken across multiple cameras and smartphones. *(English version below)*
+> 
+> **[ITA]** Utility gratuita e portable per Windows pensata per **fotografi professionisti e fotoamatori evoluti** per ordinare e rinominare cronologicamente scatti provenienti da più fotocamere e smartphone.
+
+---
+
+## 🇬🇧 ENGLISH
+
+**Giast Photo ID** is a free, portable Windows utility built for **professional and advanced photographers** who shoot with **multiple cameras and smartphones simultaneously** (e.g., two or more camera bodies during weddings, events, reportage, travel, or field sessions) and need a reliable way to merge and rename all shots in a single chronological sequence.
+
+- **Bilingual User Interface (🇮🇹 IT / 🇬🇧 EN):** Switch the entire application interface between **Italian** and **English** at any time with a single click in the top-right corner.
+- **Dark & Light Studio Themes (🌙 / ☀️):** Uses a modern **Dark Pro Studio theme** by default (inspired by Lightroom / Capture One), with a one-click toggle to switch to the **Light theme** whenever you prefer.
+
+The program reads the actual capture date and time from **EXIF** metadata (powered by *ExifTool*), sorts all photos into a **unified timeline**, and assigns a clean, consistent **daily sequential ID**, keeping **RAW + JPEG** pairs and associated **XMP** sidecar files synchronized under the exact same ID.
+
+### Key Features
+
+- **Unified Multi-Device Timeline:** Scans a folder (and subfolders) containing photos from different cameras and smartphones and sorts them chronologically down to the second.
+- **Daily Sequential ID:** Automatic progressive numbering that resets every day (e.g., `0001`, `0002`, etc.).
+- **Smart RAW + JPEG + XMP Pairing:** When shooting RAW+JPEG (e.g., `.NEF` + `.JPG`, `.CR3` + `.JPG`), both files receive the **exact same sequential number**, along with any associated Lightroom/Camera Raw `.XMP` sidecar files.
+- **Camera Clock Offset (Non-Destructive):** Was one camera's clock ahead or behind by a few minutes (or an hour due to daylight saving)? Set a time offset in seconds for that specific device during sorting without altering the original EXIF metadata.
+- **Fully Customizable Naming:** Configure author code, date format, sequence digits, short camera aliases (e.g., `CANON EOS R6` → `R6`, `NIKON Z 6` → `Z6`), and filename template via clickable tokens.
+- **Save / Load Profiles (`.json`):** Export your favorite settings to a JSON profile or load the included sample profile (`Esempio-Impostazioni-GiastPhotoID.json`) to get started immediately.
+- **Maximum Safety & One-Click Rollback:**
+  - **Full preview** before renaming any file.
+  - **Pre-flight write-permission checks** and filename collision protection.
+  - **Automatic detection** of already-compliant filenames to prevent double renaming.
+  - **CSV Log & Rollback:** Every batch operation saves a CSV mapping file that allows you to **undo (Rollback)** and restore all original filenames at any time.
+- **100% Portable:** No installation required. Just extract the folder and run `GiastPhotoID.exe`.
+
+### Download & First Launch (Windows SmartScreen Notice)
+
+1. Go to the **[Releases](https://github.com/gianlucastorani/GiastPhotoID/releases)** section and download **`GiastPhotoID_Portable.zip`**.
+2. Extract the entire `.zip` archive into any folder on your PC.
+3. **Do not move** `GiastPhotoID.exe` out of its folder: it must stay alongside `_internal`, `exiftool.exe`, and `exiftool_files`.
+4. Double-click **`GiastPhotoID.exe`** (on the very first launch, the splash screen will automatically unpack the bundled ExifTool library in ~1 second).
+   - *Windows SmartScreen Notice:* Because this is an independent freeware tool without a paid commercial code-signing certificate, Windows Defender SmartScreen may display a "Windows protected your PC" prompt on first launch. Click **"More info"** → **"Run anyway"**.
+   - *Integrity & Security (SHA-256 & Open Source):* The full Python source code (`giast_photo_id.py`) is publicly auditable in this repository, and every GitHub Release includes an official **`.sha256` checksum file** (`CertUtil -hashfile GiastPhotoID_Portable_1.0.0.zip SHA256`) so you can verify archive authenticity. *(Note: On VirusTotal, unsigned PyInstaller executables are marked clean by all major vendors, though 1–2 minor heuristic engines may occasionally flag the standard PyInstaller bootloader as a false positive).*
+
+> **Safety Tip:** Always keep a backup copy of your original photos before performing bulk file renaming operations.
 
 ---
 
@@ -68,60 +105,23 @@ Per aiutarti a capire subito come configurare il programma e come funzionano gli
 
 ---
 
-## 🇬🇧 ENGLISH
-
-**Giast Photo ID** is a free, portable Windows utility built for **professional and advanced photographers** who shoot with **multiple cameras and smartphones simultaneously** (e.g., two or more camera bodies during weddings, events, reportage, travel, or field sessions) and need a reliable way to merge and rename all shots in a single chronological sequence.
-
-- **Bilingual User Interface (🇮🇹 IT / 🇬🇧 EN):** Switch the entire application interface between **Italian** and **English** at any time with a single click in the top-right corner.
-- **Dark & Light Studio Themes (🌙 / ☀️):** Uses a modern **Dark Pro Studio theme** by default (inspired by Lightroom / Capture One), with a one-click toggle to switch to the **Light theme** whenever you prefer.
-
-The program reads the actual capture date and time from **EXIF** metadata (powered by *ExifTool*), sorts all photos into a **unified timeline**, and assigns a clean, consistent **daily sequential ID**, keeping **RAW + JPEG** pairs and associated **XMP** sidecar files synchronized under the exact same ID.
-
-### Key Features
-
-- **Unified Multi-Device Timeline:** Scans a folder (and subfolders) containing photos from different cameras and smartphones and sorts them chronologically down to the second.
-- **Daily Sequential ID:** Automatic progressive numbering that resets every day (e.g., `0001`, `0002`, etc.).
-- **Smart RAW + JPEG + XMP Pairing:** When shooting RAW+JPEG (e.g., `.NEF` + `.JPG`, `.CR3` + `.JPG`), both files receive the **exact same sequential number**, along with any associated Lightroom/Camera Raw `.XMP` sidecar files.
-- **Camera Clock Offset (Non-Destructive):** Was one camera's clock ahead or behind by a few minutes (or an hour due to daylight saving)? Set a time offset in seconds for that specific device during sorting without altering the original EXIF metadata.
-- **Fully Customizable Naming:** Configure author code, date format, sequence digits, short camera aliases (e.g., `CANON EOS R6` → `R6`, `NIKON Z 6` → `Z6`), and filename template via clickable tokens.
-- **Save / Load Profiles (`.json`):** Export your favorite settings to a JSON profile or load the included sample profile (`Esempio-Impostazioni-GiastPhotoID.json`) to get started immediately.
-- **Maximum Safety & One-Click Rollback:**
-  - **Full preview** before renaming any file.
-  - **Pre-flight write-permission checks** and filename collision protection.
-  - **Automatic detection** of already-compliant filenames to prevent double renaming.
-  - **CSV Log & Rollback:** Every batch operation saves a CSV mapping file that allows you to **undo (Rollback)** and restore all original filenames at any time.
-- **100% Portable:** No installation required. Just extract the folder and run `GiastPhotoID.exe`.
-
-### Download & First Launch (Windows SmartScreen Notice)
-
-1. Go to the **[Releases](https://github.com/gianlucastorani/GiastPhotoID/releases)** section and download **`GiastPhotoID_Portable.zip`**.
-2. Extract the entire `.zip` archive into any folder on your PC.
-3. **Do not move** `GiastPhotoID.exe` out of its folder: it must stay alongside `_internal`, `exiftool.exe`, and `exiftool_files`.
-4. Double-click **`GiastPhotoID.exe`** (on the very first launch, the splash screen will automatically unpack the bundled ExifTool library in ~1 second).
-   - *Windows SmartScreen Notice:* Because this is an independent freeware tool without a paid commercial code-signing certificate, Windows Defender SmartScreen may display a "Windows protected your PC" prompt on first launch. Click **"More info"** → **"Run anyway"**.
-   - *Integrity & Security (SHA-256 & Open Source):* The full Python source code (`giast_photo_id.py`) is publicly auditable in this repository, and every GitHub Release includes an official **`.sha256` checksum file** (`CertUtil -hashfile GiastPhotoID_Portable_1.0.0.zip SHA256`) so you can verify archive authenticity. *(Note: On VirusTotal, unsigned PyInstaller executables are marked clean by all major vendors, though 1–2 minor heuristic engines may occasionally flag the standard PyInstaller bootloader as a false positive).*
-
-> **Safety Tip:** Always keep a backup copy of your original photos before performing bulk file renaming operations.
-
----
-
-## ☕ Supporta il Progetto / Support the Project (Donations)
-
-**[ITA]** Ho sviluppato **Giast Photo ID** per risolvere un mio problema reale di gestione dell'archivio fotografico e ho deciso di rilasciarlo **gratuitamente** per aiutare chiunque abbia la stessa esigenza. Se ti ha fatto risparmiare tempo e vuoi offrirmi un caffè virtuale per ringraziarmi:
+## ☕ Support the Project (Donations) / Supporta il Progetto 
 
 **[ENG]** I developed **Giast Photo ID** to solve a real-world photography workflow problem and decided to release it **for free** to help fellow photographers. If it saved you time and you'd like to buy me a virtual coffee to say thanks:
 
+**[ITA]** Ho sviluppato **Giast Photo ID** per risolvere un mio problema reale di gestione dell'archivio fotografico e ho deciso di rilasciarlo **gratuitamente** per aiutare chiunque abbia la stessa esigenza. Se ti ha fatto risparmiare tempo e vuoi offrirmi un caffè virtuale per ringraziarmi:
+
 - **PayPal Donation:** [https://www.paypal.biz/gianlucastorani](https://www.paypal.biz/gianlucastorani)
 
-*(Le donazioni sono liberalità puramente volontarie e non danno diritto a funzioni aggiuntive o assistenza tecnica dedicata / Donations are purely voluntary and do not entitle to extra features or dedicated technical support).*
+* Donations are purely voluntary and do not entitle to extra features or dedicated technical support). / (Le donazioni sono liberalità puramente volontarie e non danno diritto a funzioni aggiuntive o assistenza tecnica dedicata*
 
 ---
 
-## 🌐 Riferimenti Ufficiali, Guide, Crediti e Licenza / Official Links, Guides, Credits & License
+## 🌐 Official Links, Guides, Credits & License / Riferimenti Ufficiali, Guide, Crediti e Licenza 
 
-- **Autore e Sito Web Ufficiale / Author & Official Website:** **Gianluca Storani (Giast)** — [www.giast.com](https://www.giast.com)
-- **Guida Ufficiale Passo-Passo (Italiano):** [https://www.giast.com/photography/giast-photo-id/](https://www.giast.com/photography/giast-photo-id/)
+- **Author & Official Website:** **Gianluca Storani (Giast) / Autore e Sito Web Ufficiale:** [www.giast.com](https://www.giast.com)
 - **Official Step-by-Step Guide (English):** [https://www.giast.com/photography/giast-photo-id-en](https://www.giast.com/photography/giast-photo-id-en)
-- **Repository GitHub Ufficiale / Official GitHub Repository:** [https://github.com/gianlucastorani/GiastPhotoID](https://github.com/gianlucastorani/GiastPhotoID)
-- **Licenza / License:** **MIT License** (see `LICENSE.txt`). Provided *"AS IS"*, without warranty of any kind.
+- **Guida Ufficiale Passo-Passo (Italiano):** [https://www.giast.com/photography/giast-photo-id/](https://www.giast.com/photography/giast-photo-id/)
+- **Official GitHub Repository / Repository GitHub Ufficiale:** [https://github.com/gianlucastorani/GiastPhotoID](https://github.com/gianlucastorani/GiastPhotoID)
+- **License: / Licenza** **MIT License** (see `LICENSE.txt`). Provided *"AS IS"*, without warranty of any kind.
 - **EXIF Engine:** Powered by and bundles **[ExifTool by Phil Harvey](https://exiftool.org/)**, distributed under the Perl License (Artistic License / GPL). Special thanks to Phil Harvey for his extraordinary tool.
